@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "Full Stack",
+    "Projects": [
+      {
+        "Path": "AngularExample.Server\\AngularExample.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "angular-example.client\\angular-example.client.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

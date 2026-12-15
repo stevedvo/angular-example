@@ -35,5 +35,5 @@ export class App implements OnInit {
     );
   }
 
-  protected readonly title = signal('angular-exmaple');
+  protected readonly title = signal('angular-example');
 }
